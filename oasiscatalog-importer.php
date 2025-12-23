@@ -3,7 +3,7 @@
 Plugin Name: Oasiscatalog Importer
 Plugin URI: https://www.oasiscatalog.com
 Description: Import products from the oasiscatalog.com catalog to WooCommerce. Upload orders from WooCommerce to oasiscatalog. Application editing widget.
-Version: 2.6.0
+Version: 3.0.0
 Text Domain: oasiscatalog-importer
 License: GPL2
 

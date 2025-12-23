@@ -7,7 +7,7 @@ use OasiscatalogImporter\Cli;
 use OasiscatalogImporter\Api;
 
 class Config {
-	public const VERSION = '2.6.0';
+	public const VERSION = '3.0.0';
 
 	public const IMG_SIZE_THUMBNAIL = [80, 60];
 	public const IMG_SIZE_SMALL     = [220, 165];
