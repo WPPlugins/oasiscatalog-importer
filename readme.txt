@@ -3,7 +3,7 @@ Contributors: oasisvisheratinnikolay
 Tags: Oasiscatalog, products, catalog, import
 Requires at least: 5.8
 Tested up to: 7.0
-Stable tag: 3.0.3
+Stable tag: 3.0.4
 Requires PHP: 7.4
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
@@ -70,6 +70,10 @@ Report bugs on the [GitHub repository](https://github.com/oasis-catalog/wp-oasis
 4. Run synchronization
 
 == Changelog ==
+
+= 3.0.4 - 2026-06-15 =
+- fix branding
+- fix update price
 
 = 3.0.3 - 2026-05-26 =
 - when upgrading from the old version of the plugin, Oasis products will be deleted and reloaded. Please be prepared for this.
